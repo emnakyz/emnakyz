@@ -7,7 +7,7 @@ I'm **Muhammet Emin Akyüz**, a software developer based in Istanbul. I build en
 
 ## About me
 
-I have nearly four years of professional experience, mostly with C# and .NET. I have worked on data modeling and performance tuning in MSSQL and PostgreSQL, caching and messaging with Redis and RabbitMQ, and centralized logging with Serilog and Seq. I've delivered API and integration work for large Turkish companies and enterprise web platforms.
+I work mostly with C# and .NET. I have worked on data modeling and performance tuning in MSSQL and PostgreSQL, caching and messaging with Redis and RabbitMQ, and centralized logging with Serilog and Seq. I've delivered API and integration work for large Turkish companies and enterprise web platforms.
 
 I'm a Software Engineering graduate of Istanbul Sabahattin Zaim University and earned the **Microsoft Certified: Azure Developer Associate** certification (2022–2023).
 
